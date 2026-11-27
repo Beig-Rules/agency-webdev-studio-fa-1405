@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>استودیو وب | آژانس طراحی و توسعه</title>
+  <style>
+    :root{--bg:#0a0a0a;--fg:#f5f5f5;--muted:#888;}
+    @media (prefers-color-scheme:light){:root{--bg:#fff;--fg:#0a0a0a;--muted:#555;}}
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:system-ui,Tahoma,sans-serif;background:var(--bg);color:var(--fg);line-height:1.7;}
+    .container{max-width:800px;margin:0 auto;padding:3rem 1.5rem;}
+    h1{font-size:2.4rem;font-weight:300;margin-bottom:1rem;}
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin:2.5rem 0;}
+    .service{padding:1.5rem;border:1px solid var(--muted);}
+    .cta{display:inline-block;margin-top:1rem;padding:0.8rem 2rem;background:var(--fg);color:var(--bg);text-decoration:none;border-radius:4px;}
+    footer{margin-top:3rem;text-align:center;color:var(--muted);}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>استودیو وب</h1>
+    <p>آژانس طراحی و توسعه وب‌سایت و اپلیکیشن برای کسب‌وکارهای ایرانی. تمرکز بر کیفیت، سرعت و تجربه کاربری عالی.</p>
+    <div class="services">
+      <div class="service"><h2>طراحی UI/UX</h2><p>واجه‌های حرفه‌ای و قابل تبدیل.</p></div>
+      <div class="service"><h2>توسعه وب</h2><p>Next.js، React، سایت‌های سریع.</p></div>
+      <div class="service"><h2>پشتیبانی</h2><p>معماری مقیاس‌پذیر و امن.</p></div>
+    </div>
+    <a href="mailto:hello@webstudio.example" class="cta">درخواست مشاوره رایگان</a>
+    <footer>ساخته‌شده با One-Page Studio · ۶ آذر ۱۴۰۵</footer>
+  </div>
+</body>
+</html>
